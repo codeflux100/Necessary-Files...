@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-dashboard",
+      "description": "A premium dashboard interface showing interview analytics",
+      "imageUrl": "https://picsum.photos/seed/talentforge1/1200/800",
+      "imageHint": "dashboard analytics"
+    },
+    {
+      "id": "auth-bg",
+      "description": "Abstract purple and indigo gradient background",
+      "imageUrl": "https://picsum.photos/seed/talentforge2/800/1200",
+      "imageHint": "purple gradient"
+    },
+    {
+      "id": "user-avatar",
+      "description": "User profile avatar placeholder",
+      "imageUrl": "https://picsum.photos/seed/talentforge3/200/200",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "hero-landing",
+      "description": "Cinematic waterfall image representing fluid progress",
+      "imageUrl": "https://i.pinimg.com/736x/dc/f9/be/dcf9be541d8db23fc3104987f88332f1.jpg",
+      "imageHint": "waterfall nature"
+    }
+  ]
+}

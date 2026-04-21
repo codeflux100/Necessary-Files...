@@ -1,0 +1,36 @@
+{
+  "node": {
+    "40031f812e30c59c9747ead6c40011908da4a48e10": {
+      "workers": {
+        "app/dashboard/interview-session/page": {
+          "moduleId": "[project]/Downloads/TalentForge-main/.next-internal/server/app/dashboard/interview-session/page/actions.js { ACTIONS_MODULE0 => \"[project]/Downloads/TalentForge-main/src/ai/flows/mock-interview-generation.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/Downloads/TalentForge-main/src/ai/flows/groq-analysis-flow.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "generateMockInterviewQuestions",
+          "filename": "Downloads/TalentForge-main/src/ai/flows/mock-interview-generation.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/interview-session/page": "action-browser"
+      },
+      "filename": "Downloads/TalentForge-main/src/ai/flows/mock-interview-generation.ts",
+      "exportedName": "generateMockInterviewQuestions"
+    },
+    "409fd29c71ca953c40b04db394610361e884eaada9": {
+      "workers": {
+        "app/dashboard/interview-session/page": {
+          "moduleId": "[project]/Downloads/TalentForge-main/.next-internal/server/app/dashboard/interview-session/page/actions.js { ACTIONS_MODULE0 => \"[project]/Downloads/TalentForge-main/src/ai/flows/mock-interview-generation.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/Downloads/TalentForge-main/src/ai/flows/groq-analysis-flow.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "analyzeResponseWithGroq",
+          "filename": "Downloads/TalentForge-main/src/ai/flows/groq-analysis-flow.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/interview-session/page": "action-browser"
+      },
+      "filename": "Downloads/TalentForge-main/src/ai/flows/groq-analysis-flow.ts",
+      "exportedName": "analyzeResponseWithGroq"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "hb2VlJfymPB9pb4wJvJMtl7H16zmVnOdWmXZFcfPRnE="
+}

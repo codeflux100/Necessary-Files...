@@ -1,0 +1,62 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 264 23% 6%;
+    --foreground: 210 20% 98%;
+    --card: 264 23% 8%;
+    --card-foreground: 210 20% 98%;
+    --popover: 264 23% 6%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 262 83% 58%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 233 67% 55%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 264 20% 15%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 262 83% 58%;
+    --accent-foreground: 210 20% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 264 20% 20%;
+    --input: 264 20% 20%;
+    --ring: 262 83% 58%;
+    --radius: 1rem;
+    --chart-1: 262 83% 58%;
+    --chart-2: 233 67% 55%;
+    --chart-3: 280 65% 60%;
+    --chart-4: 200 80% 50%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(262, 83%, 58%, 0.05) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(233, 67%, 55%, 0.05) 0px, transparent 50%);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.glass {
+  @apply bg-card/60 backdrop-blur-md border border-white/10;
+}
+
+.purple-glow {
+  box-shadow: 0 0 20px hsla(262, 83%, 58%, 0.3);
+}
+
+.purple-glow-hover:hover {
+  box-shadow: 0 0 30px hsla(262, 83%, 58%, 0.5);
+  transition: all 0.3s ease;
+}
